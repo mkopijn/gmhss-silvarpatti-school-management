@@ -1,0 +1,7 @@
+{
+  "name": "Government Model Higher Secondary School, Silvarpatti",
+  "description": "Official portal and school management system for Government Model Higher Secondary School, Silvarpatti, Theni District, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
